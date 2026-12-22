@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MercaConjectures.conjecture2_false",
+    "MercaConjectures.conjecture2_corrected",
+    "MercaConjectures.conjecture3",
+    "MercaConjectures.conjecture4_false",
+    "MercaConjectures.conjecture5"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
