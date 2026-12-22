@@ -62,7 +62,7 @@ automation:
     - method: "agent"
       models: ["Claude Fable 5.2", "Claude Opus 5.6"]
       framework: "Claude Code"
-      tool_setup: "Claude found and wrote the proofs and the Lean files, and Lean checked the files"
+      tool_setup: "The proofs and the Lean files were found and written with the assistance of an AI system, Claude, and Lean checked the files"
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -71,7 +71,7 @@ automation:
   spend_usd: "not tracked"
   notes: >-
     Sohan Bhat directed the project and published the preprint. The mathematics and the Lean code
-    were mostly produced by Claude.
+    were produced with the assistance of an AI system, Claude.
 
 fidelity:
   divergences: >-
